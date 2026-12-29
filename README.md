@@ -63,6 +63,7 @@ A curated list of product launch platforms, communities, and directories where y
 - [Shortlist SaaS](https://shortlistsaas.com/for-founders) – SaaS directory where people describe what they need and see listed products ranked by an AI fit score; founders can list up to 5 products per account for free.
 - [FinderLaunch](https://finderlaunch.com) – Community launch platform with upvotes and comments; the free launch needs no badge and goes live 65 or more days after submitting, every product page links out with a dofollow link, and a $4.99 one-time Premium launch picks the day.
 - [Goldmarked](https://goldmarked.com/submit) – Software directory with alternatives and comparison pages; free listing that goes live after the maker upvotes three other products, with a nofollow link that becomes dofollow while the maker's site shows the badge.
+- [SwipeToLaunch](https://swipetolaunch.com/submit) – Launch directory for startups, SaaS and apps where people vote by swiping right or left, with a weekly leaderboard; free listing with a homepage badge, or a one-time paid listing from $9 without one.
 
 ## AI & Tool-Focused Launch Directories
 
@@ -137,6 +138,7 @@ Follow subreddit rules carefully. Value-first posts perform best.
 - [AI Agency Search](https://aiagencysearch.com) – Directory of AI agencies searchable by service, US city and industry; free listing for agencies.
 - [BotsTest](https://botstest.com/) – Robotics and embodied AI directory with a [free, reviewed submission option](https://botstest.com/submit/) for software, models, hardware, and research resources.
 - [DleCentral](https://dlecentral.com/) – Curated directory of daily dle and browser puzzle games with a [free submission page](https://dlecentral.com/submit) for indie game makers.
+- [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/list-your-program) – Directory of affiliate programs compared by commission, cookie window and network; free listing for products that run an affiliate program, no account or badge.
 
 ## Launch Tools
 
