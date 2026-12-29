@@ -136,6 +136,7 @@ Follow subreddit rules carefully. Value-first posts perform best.
 - [AI Agency Search](https://aiagencysearch.com) – Directory of AI agencies searchable by service, US city and industry; free listing for agencies.
 - [BotsTest](https://botstest.com/) – Robotics and embodied AI directory with a [free, reviewed submission option](https://botstest.com/submit/) for software, models, hardware, and research resources.
 - [DleCentral](https://dlecentral.com/) – Curated directory of daily dle and browser puzzle games with a [free submission page](https://dlecentral.com/submit) for indie game makers.
+- [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/list-your-program) – Directory of affiliate programs compared by commission, cookie window and network; free listing for products that run an affiliate program, no account or badge.
 
 ## Launch Tools
 
